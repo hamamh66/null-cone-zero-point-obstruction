@@ -1,5 +1,7 @@
 # A zero-point obstruction for the gravitational clock on a round null cone
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737872.svg)](https://doi.org/10.5281/zenodo.24737872)
+
 Author: Habib Hamam.
 
 Code and data for the article *A Zero-Point Obstruction for the Gravitational Clock on a Round Null Cone*.
@@ -43,6 +45,10 @@ Scripts:
 python3 scripts/zero_point_numerics.py outputs
 python3 scripts/make_figures.py outputs/zero_point_results.json outputs
 ```
+
+## Citation
+
+Archived release: H. Hamam, *A zero-point obstruction for the gravitational clock on a round null cone: code and data*, version v1.0.0, Zenodo (2026), https://doi.org/10.5281/zenodo.24737872.
 
 ## License
 
