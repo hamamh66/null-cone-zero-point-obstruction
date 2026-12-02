@@ -1,0 +1,20 @@
+{
+  "title": "A zero-point obstruction for the gravitational clock on a round null cone: code and data",
+  "upload_type": "software",
+  "description": "Notebook, scripts and data reproducing the numerical checks, tables and figures of the article 'A Zero-Point Obstruction for the Gravitational Clock on a Round Null Cone'.",
+  "creators": [
+    {
+      "name": "Hamam, Habib",
+      "affiliation": "Université de Moncton"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "null cone",
+    "Raychaudhuri equation",
+    "gravitational clock",
+    "zero-point fluctuations",
+    "canonical commutation relations",
+    "quasifree states"
+  ]
+}
